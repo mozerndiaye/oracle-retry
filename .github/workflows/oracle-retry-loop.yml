@@ -24,7 +24,7 @@ jobs:
           cache: pip
           cache-dependency-path: requirements.txt
       - run: pip install -q -r requirements.txt
-      - run: python launch_loop.py
+      - run: python -u launch_loop.py
         env:
           LOOP_MINUTES: "50"
           OCI_USER: ${{ secrets.OCI_USER }}
